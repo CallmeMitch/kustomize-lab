@@ -1,6 +1,10 @@
-- op: add #action
-  path: "/spec/template/spec/env" #resouirce we want to change
-  value:             #value we want to use for patching
-    env:
+- op: add
+  path: "/spec/template/spec/env"
+  value:
     - name: PORT
       value: "8080"
+
+
+- op: replace
+  path: /spec/replicas
+  value: 1
