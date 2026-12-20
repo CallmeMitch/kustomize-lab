@@ -1,7 +1,17 @@
+---
+
+
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - ../../base
+
+
 patches:
- - target:
+  - path: nginx-deployment-patch.yaml
+    target:
       group: apps
       version: v1
-      kind: deployment
+      kind: Deployment
       name: nginx
-   path: nginx-deployment-patch.yaml
