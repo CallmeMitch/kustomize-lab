@@ -1,15 +1,15 @@
 - op: add
-  path: "/spec/template/spec/env"
+  path: "/spec/template/spec/containers/0/env"
   value:
-    - name: PORT
+    - name: "PORT"
       value: "8080"
 
 
 - op: replace
   path: /spec/replicas
-  value: 1
+  value: 4
 
 
 - op: replace
   path: /spec/template/spec/containers/0/name
-  value: "BLABLA"
+  value: "testname"
