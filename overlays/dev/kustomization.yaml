@@ -7,3 +7,9 @@ resources:
 replicas: 
   - name: nginx
     count: 3
+
+
+images:
+- name: nginx:1.27
+  newName: "nginx"
+  newTag: "1.28"
